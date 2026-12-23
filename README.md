@@ -1,68 +1,70 @@
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A5F,100:0D9488&height=220&section=header&text=Sachin%20Singh&fontSize=64&fontColor=FFFFFF&fontAlignY=38&desc=Computer%20Science%20%7C%20Backend%20%26%20Infrastructure&descAlignY=60&descSize=17&descColor=CBD5E1" width="100%" alt="Sachin Singh"/>
+  <img src="./banner.png" alt="Sachin Singh — Computer Science, Backend and Infrastructure" width="100%"/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sachinsingh070)
-[![Email](https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sachinsingh.engineer@gmail.com)
-[![LeetCode](https://img.shields.io/badge/LeetCode-0F172A?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/failed_son/)
+  <p>
+    <a href="https://linkedin.com/in/sachinsingh070">LinkedIn</a>
+    &nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="https://leetcode.com/u/failed_son/">LeetCode</a>
+    &nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="mailto:sachinsingh.engineer@gmail.com">Email</a>
+  </p>
 
-**Incoming CloudOps Software and Platform Intern @ Hewlett Packard Enterprise**
+  <strong>Incoming CloudOps Software and Platform Intern at Hewlett Packard Enterprise</strong>
 
-February 2027
+  February 2027
+
+  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=sachhu04&amp;label=Profile+views&amp;color=283CC5&amp;style=flat-square"/>
+  <img alt="GitHub followers" src="https://img.shields.io/github/followers/sachhu04?style=flat-square&amp;label=Followers&amp;color=283CC5"/>
+  <img alt="Repository stars" src="https://img.shields.io/github/stars/sachhu04?affiliations=OWNER&amp;style=flat-square&amp;label=Stars&amp;color=283CC5"/>
 
 </div>
 
----
+## About me
 
-## About Me
+I'm a final-year Computer Science and Engineering student at IIIT Kottayam (2023–2027), interested in backend engineering, infrastructure and software systems.
 
-I'm a final-year Computer Science and Engineering student at IIIT Kottayam (2023–2027), interested in backend development, infrastructure and systems engineering.
+I'm building my skills through personal projects and learning how software is designed, implemented, tested and maintained.
 
-Currently, I'm strengthening my engineering fundamentals through hands-on projects, exploring how software is built, tested, deployed and maintained.
+## Current focus
 
-## Current Focus
-
-- Backend engineering with Go and Python
+- Backend development with Go and Python
 - Linux, networking and cloud infrastructure
-- Concurrency and distributed systems fundamentals
-- System design and software architecture
-- Data structures and algorithms
-- Testing, debugging and code quality
+- Concurrency, system design and distributed systems fundamentals
+- Data structures, algorithms and software testing
 
-## Projects
+## Selected projects
 
 ### [OpsRelay](https://github.com/sachhu04/opsrelay)
 
-`In Development` · `Go`
+`Go` · `In development`
 
-A personal engineering project focused on developing my practical understanding of backend systems and infrastructure.
+A personal project for practising backend engineering and learning infrastructure concepts through hands-on implementation.
 
-I'm building it incrementally while learning and applying software engineering fundamentals.
+[View all repositories](https://github.com/sachhu04?tab=repositories)
 
-[Browse all repositories](https://github.com/sachhu04?tab=repositories)
+## Technical background
 
-## Technical Background
-
-| Category | Technologies |
+| Area | Technologies |
 | :--- | :--- |
 | Programming | C++, Python, JavaScript, TypeScript |
-| Development | React, Next.js, Node.js |
+| Web development | React, Next.js, Node.js |
 | Databases | SQL, MongoDB, Redis |
-| Version Control | Git, GitHub |
-| Currently Learning | Go, Linux, Docker, Cloud Infrastructure |
+| Version control | Git, GitHub |
+| Currently learning | Go, Linux, Docker, networking, cloud infrastructure |
 
-## Education
 
-**Indian Institute of Information Technology, Kottayam**
-
-Bachelor of Technology in Computer Science and Engineering  
-2023 – 2027
-
----
+## GitHub activity
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A5F,100:0D9488&height=100&section=footer" width="100%"/>
+  <a href="https://github.com/sachhu04">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=sachhu04&amp;show_icons=true&amp;hide_rank=true&amp;hide_border=true&amp;hide_title=true&amp;theme=github_dark&amp;disable_animations=true"/>
+      <img src="https://github-readme-stats.vercel.app/api?username=sachhu04&amp;show_icons=true&amp;hide_rank=true&amp;hide_border=true&amp;hide_title=true&amp;theme=default&amp;disable_animations=true" alt="GitHub activity statistics" width="420"/>
+    </picture>
+  </a>
 
 </div>
+
+[View contribution history](https://github.com/sachhu04#year-list-container)
