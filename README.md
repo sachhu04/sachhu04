@@ -3,22 +3,19 @@
   <img src="./banner.png" alt="Sachin Singh — Computer Science, Backend and Infrastructure" width="100%"/>
 
   <p>
-    <a href="https://linkedin.com/in/sachinsingh070"><img src="./linkedin.png" width="140" alt="LinkedIn"/></a>
+    <a href="https://linkedin.com/in/sachinsingh070"><img src="./linkedin.png" width="125" alt="LinkedIn"/></a>
     &nbsp;
-    <a href="mailto:sachinsingh.engineer@gmail.com"><img src="./gmail.png" width="140" alt="Gmail"/></a>
+    <a href="mailto:sachinsingh.engineer@gmail.com"><img src="./gmail.png" width="125" alt="Gmail"/></a>
     &nbsp;
-    <img src="./leetcode.png" width="140" alt="LeetCode"/>
+    <img src="./leetcode.png" width="125" alt="LeetCode"/>
   </p>
 
   <h3>Incoming CloudOps Software and Platform Intern</h3>
+  <p><strong>Hewlett Packard Enterprise</strong> · February 2027</p>
 
-  <strong>Hewlett Packard Enterprise</strong>
-
-  February 2027
-
-  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=sachhu04&amp;label=Profile+views&amp;color=283CC5&amp;style=flat-square"/>
-  <img alt="GitHub followers" src="https://img.shields.io/github/followers/sachhu04?style=flat-square&amp;label=Followers&amp;color=283CC5"/>
-  <img alt="Repository stars" src="https://img.shields.io/github/stars/sachhu04?affiliations=OWNER&amp;style=flat-square&amp;label=Stars&amp;color=283CC5"/>
+  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=sachhu04&amp;label=Profile+views&amp;color=2B60B5&amp;style=flat-square"/>
+  <img alt="GitHub followers" src="https://img.shields.io/github/followers/sachhu04?style=flat-square&amp;label=Followers&amp;color=2B60B5"/>
+  <img alt="Repository stars" src="https://img.shields.io/github/stars/sachhu04?affiliations=OWNER&amp;style=flat-square&amp;label=Stars&amp;color=2B60B5"/>
 
 </div>
 
