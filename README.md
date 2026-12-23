@@ -3,14 +3,16 @@
   <img src="./banner.png" alt="Sachin Singh — Computer Science, Backend and Infrastructure" width="100%"/>
 
   <p>
-    <a href="https://linkedin.com/in/sachinsingh070">LinkedIn</a>
-    &nbsp;&nbsp;·&nbsp;&nbsp;
-    <a href="https://leetcode.com/u/failed_son/">LeetCode</a>
-    &nbsp;&nbsp;·&nbsp;&nbsp;
-    <a href="mailto:sachinsingh.engineer@gmail.com">Email</a>
+    <a href="https://linkedin.com/in/sachinsingh070"><img src="./linkedin.png" width="140" alt="LinkedIn"/></a>
+    &nbsp;
+    <a href="mailto:sachinsingh.engineer@gmail.com"><img src="./gmail.png" width="140" alt="Gmail"/></a>
+    &nbsp;
+    <img src="./leetcode.png" width="140" alt="LeetCode"/>
   </p>
 
-  <strong>Incoming CloudOps Software and Platform Intern at Hewlett Packard Enterprise</strong>
+  <h3>Incoming CloudOps Software and Platform Intern</h3>
+
+  <strong>Hewlett Packard Enterprise</strong>
 
   February 2027
 
@@ -20,22 +22,22 @@
 
 </div>
 
-## About me
+# About me
 
-I'm a final-year Computer Science and Engineering student at IIIT Kottayam (2023–2027), interested in backend engineering, infrastructure and software systems.
+I'm a **final-year Computer Science and Engineering student at IIIT Kottayam (2023–2027)**, interested in backend engineering, infrastructure and software systems.
 
 I'm building my skills through personal projects and learning how software is designed, implemented, tested and maintained.
 
-## Current focus
+# Current focus
 
-- Backend development with Go and Python
-- Linux, networking and cloud infrastructure
-- Concurrency, system design and distributed systems fundamentals
-- Data structures, algorithms and software testing
+- **Backend development:** Go and Python
+- **Infrastructure:** Linux, networking and cloud fundamentals
+- **Systems:** Concurrency, system design and distributed systems fundamentals
+- **Foundations:** Data structures, algorithms and software testing
 
-## Selected projects
+# Selected projects
 
-### [OpsRelay](https://github.com/sachhu04/opsrelay)
+## [OpsRelay](https://github.com/sachhu04/opsrelay)
 
 `Go` · `In development`
 
@@ -43,7 +45,7 @@ A personal project for practising backend engineering and learning infrastructur
 
 [View all repositories](https://github.com/sachhu04?tab=repositories)
 
-## Technical background
+# Technical background
 
 | Area | Technologies |
 | :--- | :--- |
@@ -54,7 +56,7 @@ A personal project for practising backend engineering and learning infrastructur
 | Currently learning | Go, Linux, Docker, networking, cloud infrastructure |
 
 
-## GitHub activity
+# GitHub activity
 
 <div align="center">
 
